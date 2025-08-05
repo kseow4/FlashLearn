@@ -1,0 +1,2 @@
+# FlashLearn
+TypeScript + React project
